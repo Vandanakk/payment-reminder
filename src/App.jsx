@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Toaster } from 'react-hot-toast'
 import Navbar from './components/Navbar'
-import NewInvoice from './pages/NewInvoice'
+import NewInvoice from './pages/newInvoice'
 import Invoices from './pages/Invoices'
 import InvoiceDetail from './pages/InvoiceDetail'
 import Dashboard from './pages/Dashboard'
